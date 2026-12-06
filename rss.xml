@@ -6,8 +6,16 @@
     <description>Recent posts from Forrest Bourke's website.</description>
     <language>en-us</language>
     <atom:link href="https://fbourke.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 25 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <ttl>720</ttl>
+
+    <item>
+      <title>Lomography LC-A 120</title>
+      <link>https://fbourke.github.io/posts/lca120/lca120.html</link>
+      <guid>https://fbourke.github.io/posts/lca120/lca120.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Photo essay: Lomography LC-A 120.</description>
+    </item>
 
     <item>
       <title>Bayflight</title>
